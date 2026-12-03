@@ -1,14 +1,28 @@
 # 显示器分辨率恢复工具
 
+查看每台显示器的当前分辨率和首选分辨率，选择需要修复的屏幕，预览效果后再保存。
+
+**[下载 Windows x64 便携版](https://github.com/dearjnana/display-resolution-restore/releases/latest/download/display-restore-windows-x64.exe)** · [发行说明与 SHA-256](https://github.com/dearjnana/display-resolution-restore/releases/latest) · [反馈问题](https://github.com/dearjnana/display-resolution-restore/issues/new/choose)
+
+## 为什么做这个工具
+
 这个小工具起于一次拔掉 DP 显示欺骗器后的故障。Windows 仍然输出 3840 × 2160，而接着的超宽屏首选分辨率是 3440 × 1440。桌面被横向拉伸，图标看起来扁了。切回显示器的首选分辨率后，画面恢复了正常比例。
 
 工具把每台屏幕的当前分辨率和首选分辨率并排列出，方便找到需要调整的那一台。扩展桌面可以逐屏选择，复制模式下共享同一画面的屏幕按组调整。
 
 ## 使用方法
 
-1. 在 Windows 上下载并运行 [分辨率恢复.exe](https://github.com/dearjnana/display-resolution-restore/raw/refs/heads/main/分辨率恢复.exe)。
+1. 在 Windows 上下载并运行 [display-restore-windows-x64.exe](https://github.com/dearjnana/display-resolution-restore/releases/latest/download/display-restore-windows-x64.exe)。
 2. 勾选画面异常的屏幕，检查目标分辨率。工具会优先选择显示器报告且驱动支持的首选分辨率，也可以从列表中手动选择。
 3. 点击「试用所选分辨率」。画面正常就点「保留设置」。如果画面变黑或比例仍有问题，等待 15 秒，工具会尝试恢复试用前的配置。
+
+## 常见问题
+
+**插拔显示器后列表没有更新怎么办？** 点击「刷新」重新读取当前连接。扩展模式可以逐屏设置；复制模式下，同一显示组共享桌面分辨率。
+
+**首选分辨率显示「未知」怎么办？** 对照显示器型号的原生分辨率，从「目标分辨率」列表手动选择。列表取自显卡驱动提供的显示模式。
+
+**哪些设备经过验证？** 已在 Radeon RX 6900 XT 搭配 XR343CK P 的 Windows 电脑上验证启动和模式读取，当前和首选分辨率均为 3440 × 1440。多屏同时切换和倒计时还原仍需更多实机验证。欢迎在 Issues 中分享你的屏幕组合和结果。
 
 ## 源码与编译
 
@@ -21,3 +35,8 @@ cargo build --release --locked
 ```
 
 编译产物为 `target/release/display-restore.exe`。
+## 贡献与许可
+
+欢迎提交显示器兼容性反馈、文档修正和代码改进。提交前可阅读[贡献说明](CONTRIBUTING.md)，历次发布记录见[更新日志](CHANGELOG.md)。
+
+项目原创代码采用 [Zero-Clause BSD（0BSD）](LICENSE)。你可以使用、修改、商用和再发布。第三方依赖遵循各自的许可证。
