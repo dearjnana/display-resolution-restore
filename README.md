@@ -6,7 +6,7 @@
 
 ## 使用方法
 
-1. 在 Windows 上下载并运行 [分辨率恢复.exe](../../raw/refs/heads/main/分辨率恢复.exe)。
+1. 在 Windows 上下载并运行 [分辨率恢复.exe](https://github.com/dearjnana/display-resolution-restore/raw/refs/heads/main/分辨率恢复.exe)。
 2. 勾选画面异常的屏幕，检查目标分辨率。工具会优先选择显示器报告且驱动支持的首选分辨率，也可以从列表中手动选择。
 3. 点击「试用所选分辨率」。画面正常就点「保留设置」。如果画面变黑或比例仍有问题，等待 15 秒，工具会尝试恢复试用前的配置。
 
