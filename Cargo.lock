@@ -338,7 +338,7 @@ dependencies = [
 
 [[package]]
 name = "display-restore"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "eframe",
  "windows-sys 0.59.0",
